@@ -1,2 +1,3 @@
 import './styles.css';
-console.log("test")
+import loadPage from './pageload';
+loadPage();
