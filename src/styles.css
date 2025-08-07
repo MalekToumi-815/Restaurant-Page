@@ -5,19 +5,22 @@
 }
 body {
     width: 100vw;
-    height: 100vh;
+    height: fit-content;
     background-image: url('background.png');
+    background-size: cover;
+    background-repeat: no-repeat;
 }
 /* Style any top-level div that holds content */
 #content {
-    max-width: 800px;
-    margin: 40px auto;
-    padding: 40px 20px;
+    width: 800px;
+    padding: 30px 20px;
+    margin: 20px 0;
     text-align: center;
     background-color: rgba(255, 255, 255, 0.9); /* soft white background */
     border-radius: 12px;
     box-shadow: 0 8px 24px rgba(0, 0, 0, 0.1);
     backdrop-filter: blur(4px); /* optional: glass effect */
+    justify-self: center;
 }
 
 /* Main heading */
@@ -44,14 +47,13 @@ body {
 }
 
 header {
-    width: 100%;
+    width: 100vw;
     height: 60px;
     background-color: rgba(0, 0, 0, 0.5); 
     color: white;
     display: flex;
     align-items: center;
     justify-content: center;
-    margin-bottom: 20px;
     padding: 0 20px;
 }
 
@@ -77,4 +79,47 @@ nav button {
 nav button:hover {
     background-color: #81c784;  /* slightly darker green on hover */
     transform: translateY(-2px);
+}
+
+.dish-card {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    margin-bottom: 30px;
+    padding: 20px;
+    border-radius: 10px;
+    background-color: #f1f8e9; /* light natural green */
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.08);
+    transition: transform 0.3s ease;
+}
+
+.dish-card:hover {
+    transform: translateY(-4px);
+}
+
+.dish-info {
+    flex: 1;
+    padding-right: 20px;
+}
+
+.dish-info h3 {
+    font-size: 1.6rem;
+    color: #33691e;
+    margin-bottom: 10px;
+}
+
+.dish-info p {
+    color: #4e342e;
+    font-size: 1rem;
+    line-height: 1.5;
+}
+
+/* === Dish Images === */
+.dish-card img {
+    width: 200px;
+    height: 150px;
+    order: 1;
+    border-radius: 8px;
+    object-fit: cover;
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
 }
